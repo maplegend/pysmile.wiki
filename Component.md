@@ -4,9 +4,9 @@ Component is an object that animate and add logic to entities. For example, add 
 ## Examples
 ### Enity and components
 ```python
-entity.add_component(SomeComponent()) # Added component to entity and called Component's applied_on_entity method
-entity.get_component(SomeComponent) # Return first component if exists. If component doesn't exists returned None
-entity.get_components(SomeComponent) # Returns all instanses of component that applied on entity
+entity.add_component(SomeComponent()) # Add component to entity and call Component's applied_on_entity method
+entity.get_component(SomeComponent) # Return first component if exists. If component doesn't exist return None
+entity.get_components(SomeComponent) # Return all instanses of component that applied on entity
 entity.contains_component(SomeComponent) # Check if component applied on entity
 entity.remove_component(SomeComponent) # Remove all instances of component
 ```
